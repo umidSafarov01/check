@@ -8,6 +8,7 @@ function App() {
     <button>click</button>
     <p>SALOM NIMA GAP</p>
     <input type="text" placeholder="yoz" />
+    <button>enter</button>
    </div>
   )
 }
