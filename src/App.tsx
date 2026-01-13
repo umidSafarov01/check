@@ -7,6 +7,7 @@ function App() {
     <h2>salom</h2>
     <button>click</button>
     <input type="text" placeholder="yoz" />
+    <button>enter</button>
    </div>
   )
 }
